@@ -7,7 +7,6 @@ Follows the role-based access pattern documented in README:
 - POST/PUT requests: editor role or higher
 - DELETE requests: admin role or higher
 
-TODO: Add task filtering by status, priority, and assignee
 TODO: Implement task search with full-text search
 """
 from fastapi import APIRouter, HTTPException, status
