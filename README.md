@@ -381,7 +381,6 @@ if errors:
 - [ ] TODO: Add task assignment notifications
 - [ ] TODO: Implement task comments/activity log
 - [ ] TODO: Add bulk operations for tasks (bulk update, bulk delete)
-- [ ] TODO: Implement task filtering by status, priority, assignee
 - [ ] TODO: Add project archival with cascading task updates
 - [ ] Missing: Password reset functionality (security requirement)
 - [ ] Missing: Task search endpoint with full-text search
