@@ -27,7 +27,6 @@ async def list_tasks(current_user: dict):
     
     - Requires viewer role or higher (read-only access)
     - Returns all tasks in the system
-    - TODO: Add filtering by status, priority, assignee (see README Known Issues)
     
     Returns:
         List of all tasks
